@@ -1,0 +1,53 @@
+# .github/workflows/build.yml
+#
+# CI: build bryanwills.dev on every push to any branch, so a broken page shows
+# up before it reaches main. Pulls the public roadmap from OpenProject first
+# (skipped with a warning until the secrets are set). Builds only; it does not
+# deploy anything.
+
+name: Build site
+
+on:
+  push:
+    branches: ["**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Pull public roadmap from OpenProject
+        env:
+          OPENPROJECT_URL: ${{ secrets.OPENPROJECT_URL }}
+          OPENPROJECT_ROADMAP_TOKEN: ${{ secrets.OPENPROJECT_ROADMAP_TOKEN }}
+        run: node scripts/fetch-roadmap.mjs
+
+      - name: Build static site
+        run: npm run build
+
+      - name: Check the export
+        run: |
+          test -f out/index.html
+          test -f out/blog/index.html
+          test -f out/roadmap/index.html
+          echo "Pages built: $(find out -name index.html | wc -l)"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: out
+          retention-days: 7

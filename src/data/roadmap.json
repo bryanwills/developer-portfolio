@@ -1,0 +1,24 @@
+{
+  "generatedAt": null,
+  "source": "manual",
+  "projects": [
+    {
+      "name": "MealForge",
+      "items": [
+        { "id": 0, "subject": "Recipe and meal planning app", "type": "Project", "status": "In progress", "closed": false, "start": null, "due": null, "done": null }
+      ]
+    },
+    {
+      "name": "Nexus",
+      "items": [
+        { "id": 0, "subject": "Personal AI assistant on local GPU", "type": "Project", "status": "In progress", "closed": false, "start": null, "due": null, "done": null }
+      ]
+    },
+    {
+      "name": "open-synth",
+      "items": [
+        { "id": 0, "subject": "Open-source AI video presenter", "type": "Project", "status": "In progress", "closed": false, "start": null, "due": null, "done": null }
+      ]
+    }
+  ]
+}

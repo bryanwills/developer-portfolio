@@ -1,0 +1,10 @@
+---
+title: Post title
+date: 2027-01-01
+summary: One sentence for the blog list and link previews.
+tags: homelab, docker
+draft: true
+---
+
+Write the post in Markdown. Set draft: false (or delete the line) to publish.
+Save as content/blog/your-post-name.md; the file name becomes /blog/your-post-name/.

@@ -13,12 +13,14 @@ export default function Header() {
   const { header } = portfolio
 
   const navigationItems = [
-    { href: '#about', label: 'About' },
-    { href: '#experience', label: 'Experience' },
-    { href: '#skills', label: 'Skills' },
-    { href: '#projects', label: 'Projects' },
-    { href: '#github-activity', label: 'GitHub' },
-    { href: '#contact', label: 'Contact' },
+    { href: '/#about', label: 'About' },
+    { href: '/#experience', label: 'Experience' },
+    { href: '/#skills', label: 'Skills' },
+    { href: '/#projects', label: 'Projects' },
+    { href: '/roadmap/', label: 'Roadmap' },
+    { href: '/blog/', label: 'Blog' },
+    { href: '/#github-activity', label: 'GitHub' },
+    { href: '/#contact', label: 'Contact' },
   ]
 
   return (

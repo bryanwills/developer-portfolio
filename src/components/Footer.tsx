@@ -26,27 +26,27 @@ export default function Footer() {
             <h4 className="text-lg font-semibold">Quick Links</h4>
             <ul className="space-y-2">
               <li>
-                <a href="#about" className="text-muted-foreground hover:text-primary transition-colors">
+                <a href="/#about" className="text-muted-foreground hover:text-primary transition-colors">
                   About
                 </a>
               </li>
               <li>
-                <a href="#experience" className="text-muted-foreground hover:text-primary transition-colors">
+                <a href="/#experience" className="text-muted-foreground hover:text-primary transition-colors">
                   Experience
                 </a>
               </li>
               <li>
-                <a href="#projects" className="text-muted-foreground hover:text-primary transition-colors">
+                <a href="/#projects" className="text-muted-foreground hover:text-primary transition-colors">
                   Projects
                 </a>
               </li>
               <li>
-                <a href="#github-activity" className="text-muted-foreground hover:text-primary transition-colors">
+                <a href="/#github-activity" className="text-muted-foreground hover:text-primary transition-colors">
                   GitHub
                 </a>
               </li>
               <li>
-                <a href="#contact" className="text-muted-foreground hover:text-primary transition-colors">
+                <a href="/#contact" className="text-muted-foreground hover:text-primary transition-colors">
                   Contact
                 </a>
               </li>
